@@ -3,7 +3,7 @@
 Show product features through fast light-and-dark cuts, bold type and interface demonstrations.
 
 Template & full download: https://motiongit.com/@motiongit/motiongit-promo-velocity
-Version: 2.6.6-alpha.3
+Version: 2.6.6-alpha.4
 Demo available. Check the official page for current download availability.
 
 ## Technical reference

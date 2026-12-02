@@ -5,7 +5,7 @@
   "owner": "motiongit",
   "slug": "motiongit-promo-velocity",
   "website": "https://motiongit.com/@motiongit/motiongit-promo-velocity",
-  "version": "2.6.6-alpha.3",
+  "version": "2.6.6-alpha.4",
   "technical": {
     "en": [
       "Declared runtime profile: html-canvas/1.",
@@ -18,7 +18,7 @@
       "已声明时长随本期内容适配，最终节奏由包内制作计划确定。"
     ]
   },
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-02",
   "availability": "demo-only",
   "title": {
     "en": "Light and Dark Cuts · Product Promotion",

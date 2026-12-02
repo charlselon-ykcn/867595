@@ -3,7 +3,7 @@
 明暗画面快速切换，结合大字和界面展示突出产品功能，适合节奏鲜明的宣传片。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-velocity
-版本: 2.6.6-alpha.3
+版本: 2.6.6-alpha.4
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
